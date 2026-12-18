@@ -1,21 +1,177 @@
 {
- "updated": "2026-12-14T22:14:14Z",
+ "updated": "2026-12-18T17:07:29.058829Z",
  "championships": [
   {
-   "id": "motogp",
+   "id": "ESBK",
+   "name": "ESBK",
+   "color": "#bb1a1a"
+  },
+  {
+   "id": "FIM Bajas World Cup",
+   "name": "FIM Bajas World Cup",
+   "color": "#1a49bb"
+  },
+  {
+   "id": "FIM Endurance",
+   "name": "FIM Endurance",
+   "color": "#78bb1a"
+  },
+  {
+   "id": "FIM Enduro",
+   "name": "FIM Enduro",
+   "color": "#bb1aa7"
+  },
+  {
+   "id": "FIM Hard Enduro",
+   "name": "FIM Hard Enduro",
+   "color": "#1abba0"
+  },
+  {
+   "id": "FIM Moto Junior",
+   "name": "FIM Moto Junior",
+   "color": "#bb711a"
+  },
+  {
+   "id": "FIM MXGP",
+   "name": "FIM MXGP",
+   "color": "#421abb"
+  },
+  {
+   "id": "FIM Sand Races",
+   "name": "FIM Sand Races",
+   "color": "#21bb1a"
+  },
+  {
+   "id": "FIM Super Enduro",
+   "name": "FIM Super Enduro",
+   "color": "#bb1a50"
+  },
+  {
+   "id": "FIM Supercross",
+   "name": "FIM Supercross",
+   "color": "#1a7fbb"
+  },
+  {
+   "id": "FIM Supermoto S1GP",
+   "name": "FIM Supermoto S1GP",
+   "color": "#aebb1a"
+  },
+  {
+   "id": "FIM TrialGP",
+   "name": "FIM TrialGP",
+   "color": "#991abb"
+  },
+  {
+   "id": "FIM World Rally-Raid",
+   "name": "FIM World Rally-Raid",
+   "color": "#1abb6a"
+  },
+  {
+   "id": "FIM X-Trial",
+   "name": "FIM X-Trial",
+   "color": "#bb3b1a"
+  },
+  {
+   "id": "MotoGP",
    "name": "MotoGP",
    "color": "#C8102E"
   },
   {
-   "id": "worldsbk",
+   "id": "Mototurismo",
+   "name": "Mototurismo",
+   "color": "#57bb1a"
+  },
+  {
+   "id": "Nac. Enduro",
+   "name": "Nac. Enduro",
+   "color": "#bb1a86"
+  },
+  {
+   "id": "Nac. Enduro Sprint",
+   "name": "Nac. Enduro Sprint",
+   "color": "#1ab5bb"
+  },
+  {
+   "id": "Nac. Flat Track",
+   "name": "Nac. Flat Track",
+   "color": "#bb921a"
+  },
+  {
+   "id": "Nac. Hard Enduro",
+   "name": "Nac. Hard Enduro",
+   "color": "#641abb"
+  },
+  {
+   "id": "Nac. Motocross",
+   "name": "Nac. Motocross",
+   "color": "#1abb35"
+  },
+  {
+   "id": "Nac. Super Enduro",
+   "name": "Nac. Super Enduro",
+   "color": "#bb1a2f"
+  },
+  {
+   "id": "Nac. Supercross",
+   "name": "Nac. Supercross",
+   "color": "#1a5ebb"
+  },
+  {
+   "id": "Nac. Supermoto",
+   "name": "Nac. Supermoto",
+   "color": "#8dbb1a"
+  },
+  {
+   "id": "Nac. Trial",
+   "name": "Nac. Trial",
+   "color": "#ba1abb"
+  },
+  {
+   "id": "Nac. TT",
+   "name": "Nac. TT",
+   "color": "#1abb8c"
+  },
+  {
+   "id": "Road Racing",
+   "name": "Road Racing",
+   "color": "#bb5d1a"
+  },
+  {
+   "id": "WorldSBK",
    "name": "WorldSBK",
    "color": "#E85D04"
   }
  ],
  "events": [
   {
-   "id": "worldsbk-1",
-   "championship": "worldsbk",
+   "championship": "FIM TrialGP",
+   "title": "FIM X-Trial - Pamplona (2)",
+   "start": "2026-12-27",
+   "end": "2026-12-28",
+   "allDay": true,
+   "location": "Navarra Arena, Pl. Aizagerria, nº 1, 31006 Pamplona, Navarra, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM Super Enduro",
+   "title": "FIM SuperEnduro - Alemanha (2)",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "allDay": true,
+   "location": "Sachsen Arena, Am Sportzentrum 5, 01589 Riesa, Alemanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM World Rally-Raid",
+   "title": "FIM Rally-Raid - Dakar 2027 (1)",
+   "start": "2027-01-09",
+   "end": "2027-01-24",
+   "allDay": true,
+   "location": "",
+   "description": "Portimão - Marraquexe"
+  },
+  {
+   "championship": "WorldSBK",
    "title": "WorldSBK - Testes Jerez",
    "start": "2027-01-20",
    "end": "2027-01-22",
@@ -24,8 +180,25 @@
    "description": ""
   },
   {
-   "id": "worldsbk-2",
-   "championship": "worldsbk",
+   "championship": "FIM Super Enduro",
+   "title": "FIM SuperEnduro - Espanha (3)",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "allDay": true,
+   "location": "Bizkaia Arena, Azkue Kalea, 1, 48902 San Vicente de Barakaldo, Bizkaia, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM X-Trial",
+   "title": "FIM X-Trial - Leeds (3)",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "allDay": true,
+   "location": "First Direct Arena, Arena Way, Leeds LS2 8BY, Reino Unido",
+   "description": ""
+  },
+  {
+   "championship": "WorldSBK",
    "title": "WorldSBK - Testes Valência",
    "start": "2027-01-25",
    "end": "2027-01-27",
@@ -34,8 +207,7 @@
    "description": ""
   },
   {
-   "id": "worldsbk-3",
-   "championship": "worldsbk",
+   "championship": "WorldSBK",
    "title": "WorldSBK - Testes Portimão",
    "start": "2027-01-27",
    "end": "2027-01-29",
@@ -44,8 +216,7 @@
    "description": ""
   },
   {
-   "id": "motogp-1",
-   "championship": "motogp",
+   "championship": "MotoGP",
    "title": "MotoGP - Shakedown (Sepang)",
    "start": "2027-01-29",
    "end": "2027-01-31",
@@ -54,8 +225,34 @@
    "description": ""
   },
   {
-   "id": "motogp-2",
-   "championship": "motogp",
+   "championship": "FIM Sand Races",
+   "title": "FIM Sand Races - França Enduropale du Touquet (5)",
+   "start": "2027-01-30",
+   "end": "2027-02-01",
+   "allDay": true,
+   "location": "Le Touquet-Paris-Plage, França",
+   "description": ""
+  },
+  {
+   "championship": "FIM Super Enduro",
+   "title": "FIM SuperEnduro - Sérvia (4)",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "allDay": true,
+   "location": "Arena Belgrado, Bulevar Arsenija Čarnojevića 58 11070, Beograd 11070, Sérvia",
+   "description": ""
+  },
+  {
+   "championship": "FIM X-Trial",
+   "title": "FIM X-Trial - Chambéry (4)",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "allDay": true,
+   "location": "Le Phare - Chambéry Métropole, Esplanade Grégory Lemarchal, 800 Av. du Grand Arietaz, 73000 Chambéry, França",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - Testes Sepang",
    "start": "2027-01-31",
    "end": "2027-02-02",
@@ -64,8 +261,16 @@
    "description": ""
   },
   {
-   "id": "motogp-3",
-   "championship": "motogp",
+   "championship": "FIM Super Enduro",
+   "title": "FIM SuperEnduro - Hungria (5)",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "allDay": true,
+   "location": "MVM Dome, Budapest, Üllői út 133-135, 1091 Hungria",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - Testes Buriram",
    "start": "2027-02-06",
    "end": "2027-02-08",
@@ -74,8 +279,16 @@
    "description": ""
   },
   {
-   "id": "worldsbk-4",
-   "championship": "worldsbk",
+   "championship": "FIM X-Trial",
+   "title": "FIM X-Trial - Barcelona (5)",
+   "start": "2027-02-07",
+   "end": "2027-02-08",
+   "allDay": true,
+   "location": "Palau Sant Jordi, Passeig Olímpic, 5-7, Sants-Montjuïc, 08038 Barcelona, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "WorldSBK",
    "title": "WorldSBK - Testes Phillip Island",
    "start": "2027-02-15",
    "end": "2027-02-17",
@@ -84,8 +297,7 @@
    "description": ""
   },
   {
-   "id": "motogp-4",
-   "championship": "motogp",
+   "championship": "MotoGP",
    "title": "MotoGP - Testes privados Moto2 (Jerez)",
    "start": "2027-02-16",
    "end": "2027-02-18",
@@ -94,8 +306,7 @@
    "description": ""
   },
   {
-   "id": "motogp-5",
-   "championship": "motogp",
+   "championship": "MotoGP",
    "title": "MotoGP - Testes oficiais Moto3 (Jerez)",
    "start": "2027-02-18",
    "end": "2027-02-20",
@@ -104,8 +315,16 @@
    "description": ""
   },
   {
-   "id": "worldsbk-5",
-   "championship": "worldsbk",
+   "championship": "FIM X-Trial",
+   "title": "FIM X-Trial - Marselha (6)",
+   "start": "2027-02-19",
+   "end": "2027-02-20",
+   "allDay": true,
+   "location": "Marseille Sports Palace, 81 Rue Raymond Teisseire, 13009 Marseille, França",
+   "description": ""
+  },
+  {
+   "championship": "WorldSBK",
    "title": "WorldSBK - Phillip Island (1) - SBK, SSP",
    "start": "2027-02-19",
    "end": "2027-02-22",
@@ -114,8 +333,7 @@
    "description": ""
   },
   {
-   "id": "motogp-6",
-   "championship": "motogp",
+   "championship": "MotoGP",
    "title": "MotoGP - Testes oficiais Moto2 (Jerez)",
    "start": "2027-02-20",
    "end": "2027-02-22",
@@ -124,8 +342,7 @@
    "description": ""
   },
   {
-   "id": "motogp-7",
-   "championship": "motogp",
+   "championship": "MotoGP",
    "title": "MotoGP - Lançamento da temporada",
    "start": "2027-02-21",
    "end": "2027-02-22",
@@ -134,8 +351,34 @@
    "description": ""
   },
   {
-   "id": "motogp-8",
-   "championship": "motogp",
+   "championship": "FIM MXGP",
+   "title": "MXGP - Andaluzia (1)",
+   "start": "2027-02-27",
+   "end": "2027-03-01",
+   "allDay": true,
+   "location": "Circuito De Motocross Almonte, A-483, kilometro 17, 21730, Huelva, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM Super Enduro",
+   "title": "FIM SuperEnduro - França (6)",
+   "start": "2027-02-27",
+   "end": "2027-02-28",
+   "allDay": true,
+   "location": "Arena Grand Paris, 1 Av. Traversiere, 93290 Tremblay-en-France, França",
+   "description": ""
+  },
+  {
+   "championship": "FIM X-Trial",
+   "title": "FIM X-Trial - Clermont Ferrand (7)",
+   "start": "2027-03-05",
+   "end": "2027-03-06",
+   "allDay": true,
+   "location": "Zénith d'Auvergne, 1 boulevard Danielle Mitterrand, 63800 Cournon-d'Auvergne, França",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP da Tailândia (1)",
    "start": "2027-03-05",
    "end": "2027-03-08",
@@ -144,8 +387,16 @@
    "description": ""
   },
   {
-   "id": "motogp-9",
-   "championship": "motogp",
+   "championship": "FIM Super Enduro",
+   "title": "FIM SuperEnduro - Reino Unido (7)",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "allDay": true,
+   "location": "Utilita Arena Newcastle, Arena Wy., Newcastle upon Tyne NE4 7NA, Reino Unido",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP do Qatar (2)",
    "start": "2027-03-12",
    "end": "2027-03-15",
@@ -154,8 +405,25 @@
    "description": ""
   },
   {
-   "id": "worldsbk-6",
-   "championship": "worldsbk",
+   "championship": "FIM MXGP",
+   "title": "MXGP - Argentina (2)",
+   "start": "2027-03-13",
+   "end": "2027-03-15",
+   "allDay": true,
+   "location": "Circuito Moto La Cascada, Acceso A Cerro Catedral, R8400 San Carlos de Bariloche, Río Negro, Argentina",
+   "description": ""
+  },
+  {
+   "championship": "Nac. Motocross",
+   "title": "Nac. de Motocross - Alqueidão (1)",
+   "start": "2027-03-14",
+   "end": "2027-03-15",
+   "allDay": true,
+   "location": "Pista MX Alqueidao, R. Principal, Alqueidão, 2350-222 Pedrógão, Portugal",
+   "description": ""
+  },
+  {
+   "championship": "WorldSBK",
    "title": "WorldSBK - Portimão (2) - SBK, SSP, SPB, WCR",
    "start": "2027-03-19",
    "end": "2027-03-22",
@@ -164,8 +432,43 @@
    "description": ""
   },
   {
-   "id": "motogp-10",
-   "championship": "motogp",
+   "championship": "FIM World Rally-Raid",
+   "title": "FIM Rally-Raid - Abu Dhabi Desert Challenge (2)",
+   "start": "2027-03-21",
+   "end": "2027-03-27",
+   "allDay": true,
+   "location": "",
+   "description": ""
+  },
+  {
+   "championship": "FIM MXGP",
+   "title": "MXGP - Itália (3)",
+   "start": "2027-03-27",
+   "end": "2027-03-29",
+   "allDay": true,
+   "location": "Pista Motocross Montevarchi, 52025 Montevarchi, Arezzo, Itália",
+   "description": ""
+  },
+  {
+   "championship": "Nac. Motocross",
+   "title": "Nac. de Motocross - São Quintino (2)",
+   "start": "2027-03-28",
+   "end": "2027-03-29",
+   "allDay": true,
+   "location": "Crossódromo Casais de São Quintino",
+   "description": ""
+  },
+  {
+   "championship": "FIM Enduro",
+   "title": "FIM EnduroGP - Espanha (1)",
+   "start": "2027-04-02",
+   "end": "2027-04-05",
+   "allDay": true,
+   "location": "Valverde del Camino, 21600 Valverde del Camino, Huelva, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP do Brasil (3)",
    "start": "2027-04-02",
    "end": "2027-04-05",
@@ -174,8 +477,7 @@
    "description": ""
   },
   {
-   "id": "worldsbk-7",
-   "championship": "worldsbk",
+   "championship": "WorldSBK",
    "title": "WorldSBK - Valência (3) - SBK, SSP, SPB, WCR",
    "start": "2027-04-02",
    "end": "2027-04-05",
@@ -184,8 +486,43 @@
    "description": ""
   },
   {
-   "id": "motogp-11",
-   "championship": "motogp",
+   "championship": "ESBK",
+   "title": "CEV ESBK - Testes Jerez",
+   "start": "2027-04-03",
+   "end": "2027-04-05",
+   "allDay": true,
+   "location": "Circuito Permanente de Jerez, Carretera de Arcos-Jerez de la Frontera, Km 10, 11405 Jerez de la Frontera, Cádiz, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM MXGP",
+   "title": "MXGP - Sardenha (4)",
+   "start": "2027-04-03",
+   "end": "2027-04-05",
+   "allDay": true,
+   "location": "Crossodromo Comunale Le Dune, Ex Strada Provinciale 10, 09070 Riola Sardo OR, Itália",
+   "description": ""
+  },
+  {
+   "championship": "FIM X-Trial",
+   "title": "FIM X-Trial - a anunciar (Espanha ) (8)",
+   "start": "2027-04-03",
+   "end": "2027-04-04",
+   "allDay": true,
+   "location": "",
+   "description": ""
+  },
+  {
+   "championship": "FIM Endurance",
+   "title": "FIM Endurance - 24 Horas de Le Mans (1)",
+   "start": "2027-04-08",
+   "end": "2027-04-12",
+   "allDay": true,
+   "location": "Bugatti Circuit, Circuit Bugatti, 72100 Le Mans, França",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP da Argentina (4)",
    "start": "2027-04-09",
    "end": "2027-04-12",
@@ -194,8 +531,34 @@
    "description": ""
   },
   {
-   "id": "worldsbk-8",
-   "championship": "worldsbk",
+   "championship": "ESBK",
+   "title": "CEV ESBK - Jerez (1)",
+   "start": "2027-04-10",
+   "end": "2027-04-12",
+   "allDay": true,
+   "location": "Circuito Permanente de Jerez, Carretera de Arcos-Jerez de la Frontera, Km 10, 11405 Jerez de la Frontera, Cádiz, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM Supermoto S1GP",
+   "title": "FIM Supermoto S1GP - Comunidade Valenciana (1)",
+   "start": "2027-04-10",
+   "end": "2027-04-12",
+   "allDay": true,
+   "location": "Circuit d'Albaida, Plaza Mayor, 7, 46860 Albaida, Valencia, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM TrialGP",
+   "title": "FIM TrialGP - Espanha (1)",
+   "start": "2027-04-16",
+   "end": "2027-04-19",
+   "allDay": true,
+   "location": "Benahavís, 29679 Benahavís, Málaga, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "WorldSBK",
    "title": "WorldSBK - Assen (4) - SBK, SSP, SPB",
    "start": "2027-04-16",
    "end": "2027-04-19",
@@ -204,8 +567,25 @@
    "description": ""
   },
   {
-   "id": "motogp-12",
-   "championship": "motogp",
+   "championship": "FIM Hard Enduro",
+   "title": "FIM Hard Enduro - Grã-Bretanha (1)",
+   "start": "2027-04-17",
+   "end": "2027-04-19",
+   "allDay": true,
+   "location": "Bradford, Reino Unido",
+   "description": ""
+  },
+  {
+   "championship": "FIM MXGP",
+   "title": "MXGP - Extremadura (5)",
+   "start": "2027-04-17",
+   "end": "2027-04-19",
+   "allDay": true,
+   "location": "Mérida, 06800 Mérida, Badajoz, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "Testes Red Bull Rookies Cup - Jerez",
    "start": "2027-04-19",
    "end": "2027-04-22",
@@ -214,8 +594,25 @@
    "description": ""
   },
   {
-   "id": "motogp-13",
-   "championship": "motogp",
+   "championship": "FIM Enduro",
+   "title": "FIM EnduroGP - Espanha II (2)",
+   "start": "2027-04-23",
+   "end": "2027-04-26",
+   "allDay": true,
+   "location": "Oliana, 25790 Oliana, Lleida, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM TrialGP",
+   "title": "FIM TrialGP - Portugal (2)",
+   "start": "2027-04-23",
+   "end": "2027-04-26",
+   "allDay": true,
+   "location": "Viana do Castelo",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP dos EUA (5) + Baggers World CUP (1)",
    "start": "2027-04-23",
    "end": "2027-04-26",
@@ -224,8 +621,61 @@
    "description": "GP dos Estados Unidos, quinto da temporada"
   },
   {
-   "id": "motogp-14",
-   "championship": "motogp",
+   "championship": "FIM MXGP",
+   "title": "MXGP - Trentino - (6)",
+   "start": "2027-04-24",
+   "end": "2027-04-26",
+   "allDay": true,
+   "location": "Motocross Pietramurata, 38074 Dro, Trentino, Itália",
+   "description": ""
+  },
+  {
+   "championship": "Nac. Motocross",
+   "title": "Nac. de Motocross - Fernão Joanes (3)",
+   "start": "2027-04-24",
+   "end": "2027-04-26",
+   "allDay": true,
+   "location": "Crossódromo Internacional das Lajes, Estr. do Autódromo das Lajes, 6300, Portugal",
+   "description": ""
+  },
+  {
+   "championship": "FIM Hard Enduro",
+   "title": "FIM Hard Enduro - Portugal Extreme Lagares (2)",
+   "start": "2027-04-30",
+   "end": "2027-05-03",
+   "allDay": true,
+   "location": "Porto, Portugal",
+   "description": ""
+  },
+  {
+   "championship": "FIM Moto Junior",
+   "title": "FIM Moto Junior - Estoril (1)",
+   "start": "2027-05-01",
+   "end": "2027-05-03",
+   "allDay": true,
+   "location": "Autódromo Fernanda Pires da Silva, Av. Alfredo César Torres, 2646-901 Alcabideche, Portugal",
+   "description": ""
+  },
+  {
+   "championship": "FIM MXGP",
+   "title": "MXGP - China (7)",
+   "start": "2027-05-01",
+   "end": "2027-05-03",
+   "allDay": true,
+   "location": "Xangai, China",
+   "description": ""
+  },
+  {
+   "championship": "Nac. Motocross",
+   "title": "Nac. de Motocross - Cortelha (4)",
+   "start": "2027-05-02",
+   "end": "2027-05-03",
+   "allDay": true,
+   "location": "Cortelha Motocross Circuit, Salir, Portugal",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP de Espanha (6) + Red Bull Rookies Cup (1)",
    "start": "2027-05-07",
    "end": "2027-05-10",
@@ -234,8 +684,25 @@
    "description": ""
   },
   {
-   "id": "motogp-15",
-   "championship": "motogp",
+   "championship": "FIM Supermoto S1GP",
+   "title": "FIM Supermoto S1GP - Alemanha (2)",
+   "start": "2027-05-08",
+   "end": "2027-05-10",
+   "allDay": true,
+   "location": "Supermoto DM Strecke St. Wendel, Tholeyer Str., 66606 St. Wendel, Alemanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM Hard Enduro",
+   "title": "FIM Hard Enduro - Itália (3)",
+   "start": "2027-05-14",
+   "end": "2027-05-17",
+   "allDay": true,
+   "location": "Siena, 53100 Siena, Itália",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP de França (7) + Baggers World CUP (2) + Red Bull Rookies Cup (2)",
    "start": "2027-05-14",
    "end": "2027-05-17",
@@ -244,8 +711,25 @@
    "description": ""
   },
   {
-   "id": "worldsbk-9",
-   "championship": "worldsbk",
+   "championship": "ESBK",
+   "title": "CEV ESBK - Valência (2)",
+   "start": "2027-05-15",
+   "end": "2027-05-17",
+   "allDay": true,
+   "location": "Circuito Ricardo Tormo, Salida, Autovía del Este, 334, 46380 Cheste, Valencia, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM TrialGP",
+   "title": "FIM TrialGP - EUA (3)",
+   "start": "2027-05-21",
+   "end": "2027-05-24",
+   "allDay": true,
+   "location": "Sequatchie, TN 37374, Estados Unidos",
+   "description": ""
+  },
+  {
+   "championship": "WorldSBK",
    "title": "WorldSBK - Aragão (5) - SBK, SSP, SPB",
    "start": "2027-05-21",
    "end": "2027-05-24",
@@ -254,8 +738,16 @@
    "description": ""
   },
   {
-   "id": "motogp-16",
-   "championship": "motogp",
+   "championship": "FIM MXGP",
+   "title": "MXGP - Portugal (8)",
+   "start": "2027-05-22",
+   "end": "2027-05-24",
+   "allDay": true,
+   "location": "Crossódromo Internacional do Casarão, Águeda, 3750-064 Borralha, Portugal",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP de Itália (8) + Baggers World CUP (3) + Red Bull Rookies Cup (3)",
    "start": "2027-05-28",
    "end": "2027-05-31",
@@ -264,8 +756,43 @@
    "description": ""
   },
   {
-   "id": "worldsbk-10",
-   "championship": "worldsbk",
+   "championship": "ESBK",
+   "title": "CEV ESBK - Jerez (3)",
+   "start": "2027-05-29",
+   "end": "2027-05-31",
+   "allDay": true,
+   "location": "Circuito Permanente de Jerez, Carretera de Arcos-Jerez de la Frontera, Km 10, 11405 Jerez de la Frontera, Cádiz, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM MXGP",
+   "title": "MXGP - França (9)",
+   "start": "2027-05-29",
+   "end": "2027-05-31",
+   "allDay": true,
+   "location": "Saint-Jean-d'Angély, 17400 Saint-Jean-d'Angély, França",
+   "description": ""
+  },
+  {
+   "championship": "FIM Endurance",
+   "title": "FIM Endurance - 8 Horas de Spa (2)",
+   "start": "2027-06-04",
+   "end": "2027-06-06",
+   "allDay": true,
+   "location": "Circuito de Spa-Francorchamps, Rte du Circuit 55, 4970 Stavelot, Bélgica",
+   "description": ""
+  },
+  {
+   "championship": "FIM TrialGP",
+   "title": "FIM TrialGP - Japão (4)",
+   "start": "2027-06-04",
+   "end": "2027-06-07",
+   "allDay": true,
+   "location": "Motegi, Haga District, Tochigi, Japão",
+   "description": ""
+  },
+  {
+   "championship": "WorldSBK",
    "title": "WorldSBK - Most (6) - SBK, SSP, WCR",
    "start": "2027-06-04",
    "end": "2027-06-07",
@@ -274,8 +801,52 @@
    "description": ""
   },
   {
-   "id": "motogp-17",
-   "championship": "motogp",
+   "championship": "FIM Moto Junior",
+   "title": "FIM Moto Junior - Catalunha (2)",
+   "start": "2027-06-05",
+   "end": "2027-06-07",
+   "allDay": true,
+   "location": "Circuito de Barcelona-Catalunha, Mas La Moreneta s/n, 08160 Montmeló, Barcelona, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM Supermoto S1GP",
+   "title": "FIM SupermotoS1GP - Sardenha (3)",
+   "start": "2027-06-05",
+   "end": "2027-06-07",
+   "allDay": true,
+   "location": "Sardinia Circuit WS98 - Pista di Tramatza, Complanare Est, 09070 Tramatza OR, Itália",
+   "description": ""
+  },
+  {
+   "championship": "FIM Endurance",
+   "title": "FIM Endurance - 6 Horas de Spa (3)",
+   "start": "2027-06-06",
+   "end": "2027-06-07",
+   "allDay": true,
+   "location": "Circuito de Spa-Francorchamps, Rte du Circuit 55, 4970 Stavelot, Bélgica",
+   "description": ""
+  },
+  {
+   "championship": "Nac. Motocross",
+   "title": "Nac. de Motocross - Granho (5)",
+   "start": "2027-06-06",
+   "end": "2027-06-07",
+   "allDay": true,
+   "location": "Pista Motocross Granho, União das freguesias de Glória do Ribatejo e Granho, Granho, Portugal",
+   "description": ""
+  },
+  {
+   "championship": "FIM Enduro",
+   "title": "FIM EnduroGP - Portugal (3)",
+   "start": "2027-06-11",
+   "end": "2027-06-14",
+   "allDay": true,
+   "location": "Fafe, Portugal",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP da Catalunha (9) + Baggers World CUP (4)",
    "start": "2027-06-11",
    "end": "2027-06-14",
@@ -284,8 +855,52 @@
    "description": ""
   },
   {
-   "id": "worldsbk-11",
-   "championship": "worldsbk",
+   "championship": "FIM MXGP",
+   "title": "MXGP - Letónia (10)",
+   "start": "2027-06-12",
+   "end": "2027-06-14",
+   "allDay": true,
+   "location": "Ķegums, Ķegums pilsēta, Ogre Municipality, LV-5020, Letónia",
+   "description": ""
+  },
+  {
+   "championship": "FIM World Rally-Raid",
+   "title": "FIM Rally-Raid - South African Safari Rally (3)",
+   "start": "2027-06-14",
+   "end": "2027-06-20",
+   "allDay": true,
+   "location": "",
+   "description": ""
+  },
+  {
+   "championship": "FIM Hard Enduro",
+   "title": "FIM Hard Enduro - Estados Unidos Silver Kings (4)",
+   "start": "2027-06-17",
+   "end": "2027-06-20",
+   "allDay": true,
+   "location": "Silver Mountain Resort, 602 Bunker Ave, Kellogg, ID 83837, Estados Unidos",
+   "description": ""
+  },
+  {
+   "championship": "FIM Enduro",
+   "title": "FIM EnduroGP - Portugal II (4)",
+   "start": "2027-06-18",
+   "end": "2027-06-21",
+   "allDay": true,
+   "location": "Fafe, Portugal",
+   "description": ""
+  },
+  {
+   "championship": "FIM TrialGP",
+   "title": "FIM TrialGP - Andorra (5)",
+   "start": "2027-06-18",
+   "end": "2027-06-21",
+   "allDay": true,
+   "location": "Sant Julià de Lòria, AD600 Sant Julià de Lòria, Andorra",
+   "description": ""
+  },
+  {
+   "championship": "WorldSBK",
    "title": "WorldSBK - Misano (7) - SBK, SSP, SPB, WCR",
    "start": "2027-06-18",
    "end": "2027-06-21",
@@ -294,8 +909,34 @@
    "description": ""
   },
   {
-   "id": "motogp-18",
-   "championship": "motogp",
+   "championship": "FIM Moto Junior",
+   "title": "FIM Moto Junior - Brno (3)",
+   "start": "2027-06-19",
+   "end": "2027-06-21",
+   "allDay": true,
+   "location": "Circuito Masaryk, Masarykův okruh 201, 664 81 Ostrovačice, Chéquia",
+   "description": ""
+  },
+  {
+   "championship": "FIM MXGP",
+   "title": "MXGP - Alemanha (11)",
+   "start": "2027-06-19",
+   "end": "2027-06-21",
+   "allDay": true,
+   "location": "Motocross Circuit of Teutschenthal, Poststraße, 06179 Teutschenthal, Alemanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM TrialGP",
+   "title": "FIM TrialGP - Itália (6)",
+   "start": "2027-06-25",
+   "end": "2027-06-28",
+   "allDay": true,
+   "location": "Fiumalbo, 41022 Fiumalbo, Módena, Itália",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP dos Países Baixos (10) + Baggers World CUP (5) + Red Bull Rookies Cup (4)",
    "start": "2027-06-25",
    "end": "2027-06-28",
@@ -304,8 +945,52 @@
    "description": ""
   },
   {
-   "id": "motogp-19",
-   "championship": "motogp",
+   "championship": "ESBK",
+   "title": "CEV ESBK - Navarra (4)",
+   "start": "2027-06-26",
+   "end": "2027-06-28",
+   "allDay": true,
+   "location": "Circuito de Navarra, Calle Malvasia 5, 31210 Los Arcos, Navarra, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM MXGP",
+   "title": "MXGP - Grã-Bretanha (12)",
+   "start": "2027-06-26",
+   "end": "2027-06-28",
+   "allDay": true,
+   "location": "Foxhill Track, Foxhill, Swindon SN4 0DR, Reino Unido",
+   "description": ""
+  },
+  {
+   "championship": "FIM Endurance",
+   "title": "FIM Endurance - 8 Horas de Suzuka (4)",
+   "start": "2027-07-02",
+   "end": "2027-07-05",
+   "allDay": true,
+   "location": "Circuito de Suzuka, 7992 Inouchō, Suzuka, Mie 510-0295, Japão",
+   "description": ""
+  },
+  {
+   "championship": "FIM Enduro",
+   "title": "FIM EnduroGP - Itália (5)",
+   "start": "2027-07-02",
+   "end": "2027-07-05",
+   "allDay": true,
+   "location": "Scandiano, 42019 Scandiano, Reggio Emilia, Itália",
+   "description": ""
+  },
+  {
+   "championship": "FIM Moto Junior",
+   "title": "FIM Moto Junior - Misano (4)",
+   "start": "2027-07-03",
+   "end": "2027-07-05",
+   "allDay": true,
+   "location": "Misano World Circuit Marco Simoncelli, Viale Daijiro Kato, 10, 47843 Misano Adriatico RN, Itália",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP da Alemanha (11) + Red Bull Rookies Cup (5)",
    "start": "2027-07-09",
    "end": "2027-07-12",
@@ -314,8 +999,7 @@
    "description": ""
   },
   {
-   "id": "worldsbk-12",
-   "championship": "worldsbk",
+   "championship": "WorldSBK",
    "title": "WorldSBK - Donington Park (8) - SBK, SSP, SPB",
    "start": "2027-07-09",
    "end": "2027-07-12",
@@ -324,8 +1008,16 @@
    "description": ""
   },
   {
-   "id": "motogp-20",
-   "championship": "motogp",
+   "championship": "Mototurismo",
+   "title": "45.ª Concentração de Faro",
+   "start": "2027-07-15",
+   "end": "2027-07-19",
+   "allDay": true,
+   "location": "Faro, Portugal",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP da Chéquia (12)",
    "start": "2027-07-16",
    "end": "2027-07-19",
@@ -334,8 +1026,115 @@
    "description": ""
   },
   {
-   "id": "motogp-21",
-   "championship": "motogp",
+   "championship": "ESBK",
+   "title": "CEV ESBK - Aragão (5)",
+   "start": "2027-07-17",
+   "end": "2027-07-19",
+   "allDay": true,
+   "location": "Ciudad del Motor de Aragón, Crta, A-2404, km 1, 44600, Teruel, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM MXGP",
+   "title": "FIM Junior Motocross World Championship",
+   "start": "2027-07-17",
+   "end": "2027-07-19",
+   "allDay": true,
+   "location": "Pärnu, Pärnumaa, Estónia",
+   "description": ""
+  },
+  {
+   "championship": "FIM Supermoto S1GP",
+   "title": "FIM SupermotoS1GP - Chéquia (4)",
+   "start": "2027-07-17",
+   "end": "2027-07-19",
+   "allDay": true,
+   "location": "Autodrom Vysoké Mýto, Dráby 45, 566 01 Vysoké Mýto, Chéquia",
+   "description": ""
+  },
+  {
+   "championship": "Nac. Supercross",
+   "title": "Nac. Supercross - Fafe (1)",
+   "start": "2027-07-17",
+   "end": "2027-07-18",
+   "allDay": true,
+   "location": "Motocross, R. de Carvalho Lobo 103 4820, Arões (São Romão), Portugal",
+   "description": ""
+  },
+  {
+   "championship": "FIM Moto Junior",
+   "title": "FIM Moto Junior - Magny-Cours (5)",
+   "start": "2027-07-24",
+   "end": "2027-07-26",
+   "allDay": true,
+   "location": "Circuito de Nevers Magny-Cours, Technopôle CS 80001, 58471 Magny-Cours, França",
+   "description": ""
+  },
+  {
+   "championship": "FIM MXGP",
+   "title": "MXGP - Chéquia (12)",
+   "start": "2027-07-24",
+   "end": "2027-07-26",
+   "allDay": true,
+   "location": "Loket, Chéquia",
+   "description": ""
+  },
+  {
+   "championship": "Nac. Supercross",
+   "title": "Nac. de Supercross - Fernão Joanes (2)",
+   "start": "2027-07-24",
+   "end": "2027-07-25",
+   "allDay": true,
+   "location": "Crossódromo Internacional das Lajes, Estr. do Autódromo das Lajes, 6300, Portugal",
+   "description": ""
+  },
+  {
+   "championship": "FIM Enduro",
+   "title": "FIM EnduroGP - Ilha de Man (6)",
+   "start": "2027-07-30",
+   "end": "2027-08-02",
+   "allDay": true,
+   "location": "Douglas, Ilha de Man",
+   "description": ""
+  },
+  {
+   "championship": "FIM MXGP",
+   "title": "MXGP - Flandres (13)",
+   "start": "2027-07-31",
+   "end": "2027-08-02",
+   "allDay": true,
+   "location": "Lommel MX Track, Belgien, Marie Curiestraat, 3920 Lommel, Bélgica",
+   "description": ""
+  },
+  {
+   "championship": "Nac. Supercross",
+   "title": "Nac. de Supercross - Poutena (3)",
+   "start": "2027-07-31",
+   "end": "2027-08-01",
+   "allDay": true,
+   "location": "Supercross Poutena (Pista Nelson Alves), 40.409099, -8 570263, 3780-594, Portugal",
+   "description": ""
+  },
+  {
+   "championship": "Nac. Supercross",
+   "title": "Nac. de Supercross - Poutena (4)",
+   "start": "2027-08-01",
+   "end": "2027-08-02",
+   "allDay": true,
+   "location": "Supercross Poutena (Pista Nelson Alves), 40.409099, -8 570263, 3780-594, Portugal",
+   "description": ""
+  },
+  {
+   "championship": "Nac. Supercross",
+   "title": "Nac. de Supercross - Lustosa (5)",
+   "start": "2027-08-07",
+   "end": "2027-08-08",
+   "allDay": true,
+   "location": "Voltas de Rodas - Complexo Desportivo, Lustosa, Portugal",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP da Grã-Bretanha (13)",
    "start": "2027-08-13",
    "end": "2027-08-16",
@@ -344,8 +1143,43 @@
    "description": ""
   },
   {
-   "id": "motogp-22",
-   "championship": "motogp",
+   "championship": "FIM MXGP",
+   "title": "MXGP - Sweden (14)",
+   "start": "2027-08-14",
+   "end": "2027-08-16",
+   "allDay": true,
+   "location": "VM Motocross // MXGP UDDEVALLA // Uddevalla Grand Prix of Sweden, GLIMMINGEN 420, 451 92 Uddevalla, Suécia",
+   "description": ""
+  },
+  {
+   "championship": "FIM Hard Enduro",
+   "title": "FIM Hard Enduro - Suécia Forza Orza (5)",
+   "start": "2027-08-19",
+   "end": "2027-08-22",
+   "allDay": true,
+   "location": "Orsa Grönklitt, Gästcenter, Björnparksvägen 2, 794 90 Orsa, Suécia",
+   "description": ""
+  },
+  {
+   "championship": "FIM MXGP",
+   "title": "MXGP - Países Baixos (15)",
+   "start": "2027-08-21",
+   "end": "2027-08-23",
+   "allDay": true,
+   "location": "Arnhem, Países Baixos",
+   "description": ""
+  },
+  {
+   "championship": "FIM TrialGP",
+   "title": "FIM TrialGP - Grã-Bretanha (7)",
+   "start": "2027-08-27",
+   "end": "2027-08-30",
+   "allDay": true,
+   "location": "Geddington, Reino Unido",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP da Áustria (14) + Baggers World CUP (6) + Red Bull Rookies Cup (6)",
    "start": "2027-08-27",
    "end": "2027-08-30",
@@ -354,8 +1188,34 @@
    "description": ""
   },
   {
-   "id": "worldsbk-13",
-   "championship": "worldsbk",
+   "championship": "ESBK",
+   "title": "CEV ESBK - Navarra (6)",
+   "start": "2027-08-28",
+   "end": "2027-08-30",
+   "allDay": true,
+   "location": "Circuito de Navarra, Calle Malvasia 5, 31210 Los Arcos, Navarra, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM Hard Enduro",
+   "title": "FIM Hard Enduro - Itália Abstone (6)",
+   "start": "2027-09-03",
+   "end": "2027-09-06",
+   "allDay": true,
+   "location": "Abetone, 51024 Abetone, Pistoia, Itália",
+   "description": ""
+  },
+  {
+   "championship": "FIM Moto Junior",
+   "title": "FIM Moto Junior - Aragão (6)",
+   "start": "2027-09-03",
+   "end": "2027-09-06",
+   "allDay": true,
+   "location": "MotorLand Aragón, 44600 Alcañiz, Teruel, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "WorldSBK",
    "title": "WorldSBK - Never Magny-Cours (9) - SBK, SSP, SPB, WCR",
    "start": "2027-09-03",
    "end": "2027-09-06",
@@ -364,8 +1224,25 @@
    "description": ""
   },
   {
-   "id": "motogp-23",
-   "championship": "motogp",
+   "championship": "FIM MXGP",
+   "title": "MXGP - Turquia (16)",
+   "start": "2027-09-04",
+   "end": "2027-09-06",
+   "allDay": true,
+   "location": "Afyonkarahisar, Turquia",
+   "description": ""
+  },
+  {
+   "championship": "FIM Supermoto S1GP",
+   "title": "FIM SupermotoS1GP - Hungria (5)",
+   "start": "2027-09-04",
+   "end": "2027-09-06",
+   "allDay": true,
+   "location": "Black Star Speedway Visonta, Visonta, Brezova Gokartland, 3271 Hungria",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP de São Marino (15) + Red Bull Rookies Cup (7)",
    "start": "2027-09-10",
    "end": "2027-09-13",
@@ -374,8 +1251,34 @@
    "description": ""
   },
   {
-   "id": "motogp-24",
-   "championship": "motogp",
+   "championship": "FIM MXGP",
+   "title": "MXGP - Ziyang (17)",
+   "start": "2027-09-11",
+   "end": "2027-09-13",
+   "allDay": true,
+   "location": "Ziyang, Sichuan, China",
+   "description": ""
+  },
+  {
+   "championship": "FIM Endurance",
+   "title": "FIM Endurance - Bol d'Or (5)",
+   "start": "2027-09-16",
+   "end": "2027-09-20",
+   "allDay": true,
+   "location": "Circuito Paul Ricard, 2760 Rte des Hauts du Camp, 83330 Le Castellet, França",
+   "description": ""
+  },
+  {
+   "championship": "FIM TrialGP",
+   "title": "FIM TrialGP - França (8)",
+   "start": "2027-09-17",
+   "end": "2027-09-20",
+   "allDay": true,
+   "location": "La Bresse, 88250 La Bresse, França",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP de Aragão (16) + Baggers World CUP (7)",
    "start": "2027-09-17",
    "end": "2027-09-20",
@@ -384,8 +1287,52 @@
    "description": ""
   },
   {
-   "id": "worldsbk-14",
-   "championship": "worldsbk",
+   "championship": "ESBK",
+   "title": "CEV ESBK - Testes Albacete",
+   "start": "2027-09-18",
+   "end": "2027-09-20",
+   "allDay": true,
+   "location": "Albacete circuit, CM-332, 02008 Albacete, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM MXGP",
+   "title": "MXGP - Austrália (18)",
+   "start": "2027-09-18",
+   "end": "2027-09-20",
+   "allDay": true,
+   "location": "Darwin Território do Norte, Austrália",
+   "description": ""
+  },
+  {
+   "championship": "Nac. Motocross",
+   "title": "Nac. de Motocross - Lustosa (6)",
+   "start": "2027-09-19",
+   "end": "2027-09-20",
+   "allDay": true,
+   "location": "Voltas de Rodas - Complexo Desportivo, Lustosa, Portugal",
+   "description": ""
+  },
+  {
+   "championship": "FIM World Rally-Raid",
+   "title": "FIM Rally-Raid - BP Ultimate Rally-Raid Portugal (4)",
+   "start": "2027-09-21",
+   "end": "2027-09-27",
+   "allDay": true,
+   "location": "",
+   "description": ""
+  },
+  {
+   "championship": "FIM Hard Enduro",
+   "title": "FIM Hard Enduro - Espanha Hixpania (7)",
+   "start": "2027-09-23",
+   "end": "2027-09-26",
+   "allDay": true,
+   "location": "Aguilar de Campoo, 34800 Aguilar de Campoo, Palência, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "WorldSBK",
    "title": "WorldSBK - Cremona (10) - SBK, SSP, WCR",
    "start": "2027-09-24",
    "end": "2027-09-27",
@@ -394,8 +1341,25 @@
    "description": ""
   },
   {
-   "id": "motogp-25",
-   "championship": "motogp",
+   "championship": "FIM Moto Junior",
+   "title": "FIM Moto Junior - Valência (7)",
+   "start": "2027-09-25",
+   "end": "2027-09-27",
+   "allDay": true,
+   "location": "Circuito Ricardo Tormo, Salida, Autovía del Este, 334, 46380 Cheste, Valencia, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM TrialGP",
+   "title": "Trial das Nações - França",
+   "start": "2027-09-25",
+   "end": "2027-09-27",
+   "allDay": true,
+   "location": "Cahors, 46000 Cahors, França",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP de Portugal (17) + Baggers World CUP (8)",
    "start": "2027-10-01",
    "end": "2027-10-04",
@@ -404,8 +1368,61 @@
    "description": ""
   },
   {
-   "id": "motogp-26",
-   "championship": "motogp",
+   "championship": "ESBK",
+   "title": "CEV ESBK - Albacete (7)",
+   "start": "2027-10-02",
+   "end": "2027-10-03",
+   "allDay": true,
+   "location": "Albacete circuit, CM-332, 02008 Albacete, Espanha",
+   "description": ""
+  },
+  {
+   "championship": "FIM MXGP",
+   "title": "MXGP - Suíça (19)",
+   "start": "2027-10-02",
+   "end": "2027-10-04",
+   "allDay": true,
+   "location": "TBA",
+   "description": ""
+  },
+  {
+   "championship": "FIM Supermoto S1GP",
+   "title": "FIM Supermoto das Nações - França",
+   "start": "2027-10-02",
+   "end": "2027-10-04",
+   "allDay": true,
+   "location": "Racetrack \"Carole\", RD40, 93290 Tremblay-en-France, França",
+   "description": ""
+  },
+  {
+   "championship": "FIM Hard Enduro",
+   "title": "FIM Hard Enduro - Turquia Sea2Sky (8)",
+   "start": "2027-10-08",
+   "end": "2027-10-11",
+   "allDay": true,
+   "location": "Kemer, Antalya, Turquia",
+   "description": ""
+  },
+  {
+   "championship": "FIM MXGP",
+   "title": "MXGP - MX das Nações",
+   "start": "2027-10-09",
+   "end": "2027-10-11",
+   "allDay": true,
+   "location": "Assen, Países Baixos",
+   "description": ""
+  },
+  {
+   "championship": "FIM Enduro",
+   "title": "FIM EnduroGP - Grécia (7)",
+   "start": "2027-10-15",
+   "end": "2027-10-18",
+   "allDay": true,
+   "location": "Loutraki 203 00, Grécia",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP do Japão (18)",
    "start": "2027-10-15",
    "end": "2027-10-18",
@@ -414,8 +1431,7 @@
    "description": ""
   },
   {
-   "id": "worldsbk-15",
-   "championship": "worldsbk",
+   "championship": "WorldSBK",
    "title": "WorldSBK - Estoril (11) - SBK, SSP, SPB",
    "start": "2027-10-15",
    "end": "2027-10-18",
@@ -424,8 +1440,34 @@
    "description": ""
   },
   {
-   "id": "motogp-27",
-   "championship": "motogp",
+   "championship": "FIM Supermoto S1GP",
+   "title": "FIM Supermoto S1GP - Itália (6)",
+   "start": "2027-10-16",
+   "end": "2027-10-18",
+   "allDay": true,
+   "location": "Kart Planet Piemonte Srl, Via S. Benigno, 32, 12022 Busca CN, Itália",
+   "description": ""
+  },
+  {
+   "championship": "Nac. Motocross",
+   "title": "Nac. de Motocross - Tarouca (7)",
+   "start": "2027-10-17",
+   "end": "2027-10-18",
+   "allDay": true,
+   "location": "Complexo Motorizado Agostinho Cardoso MAKITO, Unnamed Road, Tarouca, Portugal",
+   "description": ""
+  },
+  {
+   "championship": "FIM Enduro",
+   "title": "FIM EnduroGP - Grécia (8)",
+   "start": "2027-10-22",
+   "end": "2027-10-25",
+   "allDay": true,
+   "location": "Loutraki 203 00, Grécia",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP da Malásia (19)",
    "start": "2027-10-22",
    "end": "2027-10-25",
@@ -434,8 +1476,16 @@
    "description": ""
   },
   {
-   "id": "motogp-28",
-   "championship": "motogp",
+   "championship": "FIM World Rally-Raid",
+   "title": "FIM Rally-Raid - Rally de Marrocos (5)",
+   "start": "2027-10-24",
+   "end": "2027-10-30",
+   "allDay": true,
+   "location": "",
+   "description": ""
+  },
+  {
+   "championship": "MotoGP",
    "title": "MotoGP - GP  da Indonésia (20)",
    "start": "2027-10-29",
    "end": "2027-11-01",
@@ -444,8 +1494,7 @@
    "description": ""
   },
   {
-   "id": "worldsbk-16",
-   "championship": "worldsbk",
+   "championship": "WorldSBK",
    "title": "WorldSBK - Xangai (12) - SBK, SSP",
    "start": "2027-10-29",
    "end": "2027-11-01",
@@ -454,8 +1503,7 @@
    "description": ""
   },
   {
-   "id": "motogp-29",
-   "championship": "motogp",
+   "championship": "MotoGP",
    "title": "MotoGP - GP da Austrália (21)",
    "start": "2027-11-12",
    "end": "2027-11-15",
@@ -464,8 +1512,7 @@
    "description": ""
   },
   {
-   "id": "motogp-30",
-   "championship": "motogp",
+   "championship": "MotoGP",
    "title": "MotoGP - GP da Comunidade Valenciana (22)",
    "start": "2027-11-26",
    "end": "2027-11-29",
