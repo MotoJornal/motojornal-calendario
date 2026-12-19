@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:20:06Z",
+ "updated": "2026-12-19T18:28:42Z",
  "championships": [
   {
    "id": "esbk",
@@ -149,7 +149,7 @@
  ],
  "events": [
   {
-   "championship": "fim-trialgp",
+   "championship": "fim-x-trial",
    "title": "FIM X-Trial - Pamplona (2)",
    "start": "2026-12-27",
    "end": "2026-12-28",
