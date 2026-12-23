@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:06:36Z",
+ "updated": "2026-12-23T18:29:40Z",
  "championships": [
   {
    "id": "esbk",
@@ -344,7 +344,7 @@
   },
   {
    "championship": "outros-eventos",
-   "title": "Intermot",
+   "title": "Intermot - Salão de Colónia",
    "start": "2027-02-19",
    "end": "2027-02-22",
    "allDay": true,
