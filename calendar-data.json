@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:28:42Z",
+ "updated": "2026-12-23T11:06:36Z",
  "championships": [
   {
    "id": "esbk",
@@ -137,9 +137,14 @@
    "color": "#bb5d1a"
   },
   {
+   "id": "outros-eventos",
+   "name": "Outros Eventos",
+   "color": "#2e1abb"
+  },
+  {
    "id": "road-racing",
    "name": "Road Racing",
-   "color": "#2e1abb"
+   "color": "#36bb1a"
   },
   {
    "id": "worldsbk",
@@ -148,6 +153,15 @@
   }
  ],
  "events": [
+  {
+   "championship": "outros-eventos",
+   "title": "Jogos Intercontinentais FIM",
+   "start": "2026-12-11",
+   "end": "2026-12-14",
+   "allDay": true,
+   "location": "Autódromo Internacional de Goiânia Ayrton Senna, Rodovia GO 020 - Km 04 s/n Parque Lozandes - Alphaville Araguaia, Goiânia - GO, 74775-013, Brasil",
+   "description": ""
+  },
   {
    "championship": "fim-x-trial",
    "title": "FIM X-Trial - Pamplona (2)",
@@ -326,6 +340,15 @@
    "end": "2027-02-20",
    "allDay": true,
    "location": "Marseille Sports Palace, 81 Rue Raymond Teisseire, 13009 Marseille, França",
+   "description": ""
+  },
+  {
+   "championship": "outros-eventos",
+   "title": "Intermot",
+   "start": "2027-02-19",
+   "end": "2027-02-22",
+   "allDay": true,
+   "location": "Koelnmess",
    "description": ""
   },
   {
